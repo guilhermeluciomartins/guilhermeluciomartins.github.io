@@ -10,46 +10,22 @@ I am an agronomist and soil scientist who works at the intersection of microbial
 
 You can download my CV [here](files/CV_Guilherme_Lucio_Martins_2026.pdf) with the description of my education, working experience, and publications.
 
-## Skills
+# Skills
 
-Throughout my academic career I have taken part in a range of studies that
-shaped a broad methodological portfolio, spanning soil and environmental
-chemistry, molecular microbial ecology, bioinformatics, and applied statistics.
+I study how microbial communities drive carbon and nutrient cycling in soils —
+which organisms are present, what they are capable of, and how that capability
+translates into the transformation of organic matter. My work spans
+molecular and biochemical characterization at the bench, sequence-based
+community and functional analysis, high-resolution characterization of soil
+organic matter, and the statistical modelling needed to link them.
 
-### Soil chemistry and fertility
-- Soil fertility analysis: plant-available macro- and micronutrients by
-  ion-exchange resin and DTPA extraction (van Raij et al., 1997; EMBRAPA
-  methods).
-- Soil phosphorus fractionation (Hedley et al., 1982): sequential extraction
-  separating labile, moderately labile, organic, non-labile and residual P pools.
-- Soil carbon fractionation into particulate organic matter (POM) and
-  mineral-associated organic matter (MAOM) following Cambardella & Elliott (1992).
-- Total C and N and their stable isotopes (δ¹³C, δ¹⁵N) in soil and plant
-  samples.
+## Microbial ecology
 
-### Dissolved organic matter
-- Extraction and quantification of dissolved organic carbon (DOC).
-- Dissolved organic matter (DOM) isolation by solid-phase extraction (PPL
-  cartridges) and molecular characterization by high-resolution mass
-  spectrometry.
-- Molecular formula assignment with the MFAssignR package and compositional
-  classification of DOM using van Krevelen diagrams.
+### Molecular and biochemical characterization
+Measuring the size, composition and activity of soil microbial communities
+directly, using the biomarkers and enzyme activities that reflect what
+communities are actually doing.
 
-### Organic residues and fertilizers
-- Composting of organic residues, including animal manures and
-  agro-industrial by-products.
-- Characterization of organic fertilizers following USEPA methods 3051A and
-  6010: pH; total organic carbon by dry combustion and wet oxidation
-  (Walkley–Black); total nitrogen by Kjeldahl digestion; labile macronutrients
-  (P, K, Ca, Mg, S) and micronutrients (Fe, Mn, Zn, Cu, B) by calcium-acetate
-  and microwave-assisted digestion.
-
-### Plant analyses
-- Total carbon and nitrogen in plant tissue by dry combustion.
-- Nitric–perchloric acid digestion of plant tissue for elemental
-  quantification.
-
-### Soil biology and microbial ecology (bench)
 - DNA extraction from soil, litter, plant tissue and organic residues.
 - Phospholipid fatty acid (PLFA) extraction and assignment to microbial
   functional groups.
@@ -58,7 +34,10 @@ chemistry, molecular microbial ecology, bioinformatics, and applied statistics.
 - Microcosm incubation experiments on pesticide mineralization using a
   dilution-to-extinction approach with ¹⁴C-labelled molecules.
 
-### Bioinformatics
+### Sequence-based community and functional analysis
+Turning raw sequencing data into interpretable biology: who is present in a
+soil community, and what metabolic capacity they carry.
+
 - Amplicon sequencing analysis of the 16S rRNA gene and the fungal ITS region
   (DADA2 pipeline).
 - Functional prediction from amplicon data with PICRUSt2.
@@ -69,23 +48,74 @@ chemistry, molecular microbial ecology, bioinformatics, and applied statistics.
   databases, including PCycDB (phosphorus) and dbCAN (carbohydrate-active
   enzymes).
 
-### Biostatistics and data analysis
-- Univariate analysis: ANOVA, Pearson and Spearman correlation.
-- Multivariate and community analysis: PERMANOVA, ordination (PCoA, NMDS,
-  RDA), alpha-diversity indices and co-occurrence network analysis.
-- Differential abundance analysis: ALDEx2, LinDA and MaAsLin2.
-- Modelling: linear mixed-effects models (LMM), random forest for regression
-  and classification, structural equation modelling (piecewiseSEM, lavaan) and
-  partial least squares path modelling (PLS-PM).
+### Community ecology statistics
+Testing whether communities differ, what drives those differences, and which
+taxa or functions respond — the analytical layer that makes sequencing data
+answer an ecological question.
 
-### Experimental design and field work
-- Greenhouse experiments with maize, soybean and tree seedlings.
-- Experimental design and analysis for completely randomized and randomized
-  complete block designs.
-- Planning and execution of field sampling campaigns for soil, litter and
-  plant material.
+- Community composition: PERMANOVA and ordination (PCoA, NMDS, RDA).
+- Alpha-diversity indices and co-occurrence network analysis.
+- Differential abundance analysis: ALDEx2, LinDA and MaAsLin2.
+
+## Soil science and biogeochemistry
+
+### Soil organic matter: pools and molecular composition
+Resolving soil organic matter into fractions that differ in persistence, and
+characterizing the dissolved fraction at the level of individual molecular
+formulae.
+
+- Soil carbon fractionation into particulate organic matter (POM) and
+  mineral-associated organic matter (MAOM) following Cambardella & Elliott.
+- Total C and N and their stable isotopes (δ¹³C, δ¹⁵N) in soil and plant
+  samples.
+- Extraction and quantification of dissolved organic carbon (DOC).
+- Dissolved organic matter (DOM) isolation by solid-phase extraction (PPL
+  cartridges) and molecular characterization by high-resolution mass
+  spectrometry.
+- Molecular formula assignment with the MFAssignR package and compositional
+  classification of DOM using van Krevelen diagrams.
+
+### Soil fertility and phosphorus cycling
+Quantifying the nutrients available to plants and microbes, and separating
+phosphorus into pools that differ in how readily they cycle.
+
+- Soil fertility analysis: plant-available macro- and micronutrients by
+  ion-exchange resin and DTPA extraction (van Raij et al., 1997; EMBRAPA
+  methods).
+- Soil phosphorus fractionation (Hedley et al., 1982): sequential extraction
+  separating labile, moderately labile, organic, non-labile and residual P
+  pools.
+- Total carbon and nitrogen in plant tissue by dry combustion.
+- Nitric–perchloric acid digestion of plant tissue for elemental
+  quantification.
+
+### Organic residues and fertilizers
+Composting and characterizing organic wastes to determine their value and
+safety as nutrient sources.
+
+- Composting of organic residues and wastes, including animal manures and
+  agro-industrial by-products.
+- Characterization of organic fertilizers following USEPA methods 3051A and
+  6010: pH; total organic carbon by dry combustion and wet oxidation
+  (Walkley–Black); total nitrogen by Kjeldahl digestion; labile macronutrients
+  (P, K, Ca, Mg, S) and micronutrients (Fe, Mn, Zn, Cu, B) by calcium-acetate
+  and microwave-assisted digestion.
+
+## Cross-cutting
+
+### Statistical modelling
+Building models that handle nested experimental designs, non-linear
+relationships, and causal pathways among many interacting variables.
+
+- Linear mixed-effects models (LMM) for nested and repeated-measures designs.
+- Random forest for regression and classification.
+- Structural equation modelling (piecewiseSEM, lavaan) and partial least
+  squares path modelling (PLS-PM).
+- Univariate analysis: ANOVA, Pearson and Spearman correlation.
 
 ### Analytical instrumentation
+Platforms I have operated directly, with the measurements they supported.
+
 - **ICP-OES** — multi-element quantification in digested organic fertilizers
   and residues.
 - **Atomic absorption spectrophotometry (AAS)** — macro- and micronutrients in
@@ -96,10 +126,17 @@ chemistry, molecular microbial ecology, bioinformatics, and applied statistics.
 - **High-resolution mass spectrometry (Orbitrap Elite)** — molecular-level
   characterization of dissolved organic matter.
 - **GC-FID and GC-MS** — PLFA quantification and peak identification.
-- **TOC-V<sub>CPN</sub> (Shimadzu)** — dissolved and total organic carbon.
+- **TOC-V~CPN~ (Shimadzu)** — dissolved and total organic carbon.
 - **Liquid scintillation spectroscopy** — ¹⁴CO₂ quantification in
   radioisotope-based mineralization assays.
 - **Microwave-assisted digestion systems** — sample preparation under USEPA
   3051A.
 - **UV-Vis spectrophotometry** — colorimetric endpoints in soil enzyme assays
   and phosphorus fractionation.
+
+### Experimental design and field work
+- Greenhouse experiments with maize, soybean and tree seedlings.
+- Experimental design and analysis for completely randomized and randomized
+  complete block designs.
+- Planning and execution of field sampling campaigns for soil, litter and
+  plant material.
