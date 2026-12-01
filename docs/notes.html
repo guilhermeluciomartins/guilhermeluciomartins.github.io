@@ -86,9 +86,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-date','listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-image','listing-date','listing-title','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: [],
+      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description","listing-categories"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -184,15 +184,8 @@ window.Quarto = {
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#agroforestry-succession-is-linked-to-soil-carbon-stabilization-in-tropical-ecosystems" id="toc-agroforestry-succession-is-linked-to-soil-carbon-stabilization-in-tropical-ecosystems" class="nav-link active" data-scroll-target="#agroforestry-succession-is-linked-to-soil-carbon-stabilization-in-tropical-ecosystems">Agroforestry succession is linked to soil carbon stabilization in tropical ecosystems</a></li>
-  <li><a href="#how-does-forest-cover-affect-the-litter-fungal-community-on-secondary-forests" id="toc-how-does-forest-cover-affect-the-litter-fungal-community-on-secondary-forests" class="nav-link" data-scroll-target="#how-does-forest-cover-affect-the-litter-fungal-community-on-secondary-forests">How does forest cover affect the litter fungal community on secondary forests?</a></li>
-  </ul>
-</nav>
-    </div>
+        
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(2)</span></div><div class="category" data-category="QWdyb2ZvcmVzdHJ5">Agroforestry <span class="quarto-category-count">(1)</span></div><div class="category" data-category="QW1hem9u">Amazon <span class="quarto-category-count">(1)</span></div><div class="category" data-category="QXRsYW50aWMlMjBGb3Jlc3Q=">Atlantic Forest <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Q2FyYm9uJTIwY3ljbGU=">Carbon cycle <span class="quarto-category-count">(2)</span></div><div class="category" data-category="RE9N">DOM <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Rm9yZXN0JTIwcmVzdG9yYXRpb24=">Forest restoration <span class="quarto-category-count">(1)</span></div><div class="category" data-category="RnVuZ2klMjBjb21tdW5pdHk=">Fungi community <span class="quarto-category-count">(1)</span></div></div></div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
@@ -215,40 +208,77 @@ window.Quarto = {
 </header>
 
 
-<section id="agroforestry-succession-is-linked-to-soil-carbon-stabilization-in-tropical-ecosystems" class="level2">
-<h2 class="anchored" data-anchor-id="agroforestry-succession-is-linked-to-soil-carbon-stabilization-in-tropical-ecosystems">Agroforestry succession is linked to soil carbon stabilization in tropical ecosystems</h2>
-<p>Tropical agroforestry systems are essential to balancing food production, smallholder income, and sustainable natural resource use. In this study, we explored biogeochemical and microbial interactions in tropical environments that are still not fully understood.</p>
-<p>We investigated the associations between dissolved organic matter (DOM) composition and microbial functional genes involved in soil carbon cycling across Amazonian agroforestry systems at different successional stages. Our findings show that soil microorganisms shape their metabolic potential according to the resources available in the DOM.</p>
-<p>Degraded pasture and early agroforest systems (~10 years) contain a less diverse pool of DOM compounds with lower structural complexity, favoring faster organic matter cycling but potentially contributing less to soil carbon stabilization. In contrast, older agroforestry systems (~30 years) present more complex vegetation structure, resulting in a higher diversity of DOM compounds with greater structural complexity. These conditions promoted slower and potentially more stable organic matter cycling, driven primarily by soil fungal communities.</p>
-<p>Our results highlight the importance of sustainable agriculture in reconciling agricultural production with the preservation of stable carbon pools in Amazonian soils.</p>
-<p>Full open access <a href="https://doi.org/10.1016/j.jenvman.2026.131266">here</a>.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="images/FIG6.png" class="img-fluid figure-img"></p>
-<figcaption>A conceptual diagram showing the main changes to microbial and dissolved organic matter (DOM) cycling in an agroforestry chronosequence and the potential soil attributes influencing these changes.</figcaption>
-</figure>
+<p>Short, informal write-ups of my research — the practical version, without the journal formatting.</p>
+
+
+
+
+<div class="quarto-listing quarto-listing-container-grid" id="listing-listing">
+<div class="list grid quarto-listing-cols-3">
+<div class="g-col-1" data-index="0" data-categories="Q2FyYm9uJTIwY3ljbGUlMkNBZ3JvZm9yZXN0cnklMkNBbWF6b24lMkNET00=" data-listing-date-sort="1792033200000" data-listing-file-modified-sort="1796148306539" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="190">
+<a href="./notes/agroforestry-soil-carbon/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./notes/agroforestry-soil-carbon/FIG6.png" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Agroforestry succession is linked to soil carbon stabilization in tropical ecosystems
+</h5>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q2FyYm9uJTIwY3ljbGU='); return false;">Carbon cycle</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('QWdyb2ZvcmVzdHJ5'); return false;">Agroforestry</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('QW1hem9u'); return false;">Amazon</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('RE9N'); return false;">DOM</div>
+
 </div>
-</section>
-<section id="how-does-forest-cover-affect-the-litter-fungal-community-on-secondary-forests" class="level2">
-<h2 class="anchored" data-anchor-id="how-does-forest-cover-affect-the-litter-fungal-community-on-secondary-forests">How does forest cover affect the litter fungal community on secondary forests?</h2>
-<p>Forest fragmentation is a problem that limits forest restoration projects, hindering the recovery of ecosystem services in secondary forests and creating the risk that a forest fragment may never become self-sufficient. Many of these problems arise from increased edge effects, lower plant and animal biodiversity, and consequently reduced biological activity within these fragments.</p>
-<p>Soil microorganisms are frequently used as bioindicators of biological processes and can respond long before the effects become visible in other organisms, such as fully developed trees. For this reason, we set out a field study to understand how the fungi community varied across different levels of forest fragmentation (in this case, using percentage of forest cover) in secondary forests of different ages. The aim of the study was to understand whether functional groups of fungi would shift according to these variables, and whether an increase in vegetation cover in secondary forests would help restore some of their ecosystem functions, such as organic matter cycling. For this reason, we chose to focus on litter fungi, as they are the first agents to act in the decomposition of organic matter and its ecology remain a poorly understood in tropical environments.</p>
-<p>From this study, we observed that increased forest cover during forest restoration helped to increase tree diversity over time and, in turn, this improved the nutritional quality of the litter, which altered the abundance of different functional groups such as wood decomposers, endophytic fungi, plant parasites, and pathogenic fungi. Greater forest cover increased the presence of beneficial groups while reducing the presence of pathogenic organisms, indicating that forest restoration is about far more than time alone — it is about restoring forests with greater potential to self recovery and connecting isolated forest fragments.</p>
-<p>Read the full story of this study <a href="https://doi.org/10.1111/mec.70325">here</a>.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="images/FIG_LITTER.png" class="img-fluid figure-img"></p>
-<figcaption>A graphical abstract explaining the concept of the study and its main findings.</figcaption>
-</figure>
+<div class="card-text listing-description">
+<p>Older Amazonian agroforests build a more complex pool of dissolved organic matter, driving slower and more stable carbon cycling through soil fungi.</p>
 </div>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+Oct 15, 2026
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="1" data-categories="Q2FyYm9uJTIwY3ljbGUlMkNGb3Jlc3QlMjByZXN0b3JhdGlvbiUyQ0F0bGFudGljJTIwRm9yZXN0JTJDRnVuZ2klMjBjb21tdW5pdHk=" data-listing-date-sort="1792033200000" data-listing-file-modified-sort="1796148296769" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="302">
+<a href="./notes/litter-fungi-forest-cover/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./notes/litter-fungi-forest-cover/FIG_LITTER.png" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+How does forest cover affect the litter fungal community on secondary forests?
+</h5>
+<div class="listing-categories">
 
+<div class="listing-category" onclick="window.quartoListingCategory('Q2FyYm9uJTIwY3ljbGU='); return false;">Carbon cycle</div>
 
+<div class="listing-category" onclick="window.quartoListingCategory('Rm9yZXN0JTIwcmVzdG9yYXRpb24='); return false;">Forest restoration</div>
 
-</section>
+<div class="listing-category" onclick="window.quartoListingCategory('QXRsYW50aWMlMjBGb3Jlc3Q='); return false;">Atlantic Forest</div>
 
-<div class="quarto-listing quarto-listing-container-default" id="listing-listing">
-<div class="list quarto-listing-default">
+<div class="listing-category" onclick="window.quartoListingCategory('RnVuZ2klMjBjb21tdW5pdHk='); return false;">Fungi community</div>
 
+</div>
+<div class="card-text listing-description">
+<p>Forest fragmentation is a problem that limits forest restoration projects, hindering the recovery of ecosystem services. Microbes can used as bioindicators and respond long…</p>
+</div>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+Oct 15, 2026
+</div>
+</div>
+</div>
+</div></a>
+</div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div></main> <!-- /main -->

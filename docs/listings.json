@@ -1,6 +1,9 @@
 [
   {
     "listing": "/notes.html",
-    "items": []
+    "items": [
+      "/notes/agroforestry-soil-carbon/index.html",
+      "/notes/litter-fungi-forest-cover/index.html"
+    ]
   }
 ]

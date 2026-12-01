@@ -1,0 +1,18 @@
+---
+title: "Agroforestry succession is linked to soil carbon stabilization in tropical ecosystems"
+description: "Older Amazonian agroforests build a more complex pool of dissolved organic matter, driving slower and more stable carbon cycling through soil fungi."
+date: 2026-10-15
+image: FIG6.png
+categories: [Carbon cycle, Agroforestry, Amazon, DOM]
+---
+
+
+Tropical agroforestry systems are essential to balancing food production, smallholder income, and sustainable natural resource use. In this study, we explored biogeochemical and microbial interactions in tropical environments that are still not fully understood.
+
+We investigated the associations between dissolved organic matter (DOM) composition and microbial functional genes involved in soil carbon cycling across Amazonian agroforestry systems at different successional stages. Our findings show that soil microorganisms shape their metabolic potential according to the resources available in the DOM.
+
+Degraded pasture and early agroforest systems (~10 years) contain a less diverse pool of DOM compounds with lower structural complexity, favoring faster organic matter cycling but potentially contributing less to soil carbon stabilization. In contrast, older agroforestry systems (~30 years) present more complex vegetation structure, resulting in a higher diversity of DOM compounds with greater structural complexity. These conditions promoted slower and potentially more stable organic matter cycling, driven primarily by soil fungal communities.
+
+Our results highlight the importance of sustainable agriculture in reconciling agricultural production with the preservation of stable carbon pools in Amazonian soils.
+
+![A conceptual diagram showing the main changes to microbial and dissolved organic matter (DOM) cycling in an agroforestry chronosequence.](FIG6.png)

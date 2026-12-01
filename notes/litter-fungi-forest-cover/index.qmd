@@ -1,0 +1,17 @@
+---
+title: "How does forest cover affect the litter fungal community on secondary forests?"
+description: "Forest fragmentation is a problem that limits forest restoration projects, hindering the recovery of ecosystem services. Microbes can used as bioindicators and respond long before the effects become visible in other macrorganisms."
+date: 2026-10-15
+image: FIG_LITTER.png
+categories: [Carbon cycle, Forest restoration, Atlantic Forest, Fungi community]
+---
+
+Forest fragmentation is a problem that limits forest restoration projects, hindering the recovery of ecosystem services in secondary forests and creating the risk that a forest fragment may never become self-sufficient. Many of these problems arise from increased edge effects, lower plant and animal biodiversity, and consequently reduced biological activity within these fragments.
+
+Soil microorganisms are frequently used as bioindicators of biological processes and can respond long before the effects become visible in other organisms, such as fully developed trees. For this reason, we set out a field study to understand how the fungi community varied across different levels of forest fragmentation (in this case, using percentage of forest cover) in secondary forests of different ages. The aim of the study was to understand whether functional groups of fungi would shift according to these variables, and whether an increase in vegetation cover in secondary forests would help restore some of their ecosystem functions, such as organic matter cycling. For this reason, we chose to focus on litter fungi, as they are the first agents to act in the decomposition of organic matter and its ecology remain a poorly understood in tropical environments.
+
+From this study, we observed that increased forest cover during forest restoration helped to increase tree diversity over time and, in turn, this improved the nutritional quality of the litter, which altered the abundance of different functional groups such as wood decomposers, endophytic fungi, plant parasites, and pathogenic fungi. Greater forest cover increased the presence of beneficial groups while reducing the presence of pathogenic organisms, indicating that forest restoration is about far more than time alone — it is about restoring forests with greater potential to self recovery and connecting isolated forest fragments.
+
+Read the full story of this study [here](https://doi.org/10.1111/mec.70325).
+
+![A graphical abstract explaining the concept of the study and its main findings.](FIG_LITTER.png)
