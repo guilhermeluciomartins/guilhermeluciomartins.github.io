@@ -1,18 +1,23 @@
 ---
-title: "Agroforestry succession is linked to soil carbon stabilization in tropical ecosystems"
+title: "Linking agroforestry succession to soil carbon stabilization in tropical ecosystems"
 description: "Older Amazonian agroforests build a more complex pool of dissolved organic matter, driving slower and more stable carbon cycling through soil fungi."
 date: 2026-10-15
 image: FIG6.png
 categories: [Carbon cycle, Agroforestry, Amazon, DOM]
 ---
 
+Soil can store more carbon than plants and atmosphere together, but land use management can define how much of it stays there. In the Amazon, agroforestry systems are one of the few approaches that try to satisfy three goals at once: producing food, supporting smallholder income, and keeping natural resources intact. But how long does it take for an agroforest to actually start locking carbon away in the soil?
 
-Tropical agroforestry systems are essential to balancing food production, smallholder income, and sustainable natural resource use. In this study, we explored biogeochemical and microbial interactions in tropical environments that are still not fully understood.
+To find out, we studied how soil microbes interact with soil organic matter across Amazonian agroforestry systems of different ages. We looked at two things together: the chemical composition of dissolved organic matter (DOM), and the genes microbes use to break down and cycle carbon.
 
-We investigated the associations between dissolved organic matter (DOM) composition and microbial functional genes involved in soil carbon cycling across Amazonian agroforestry systems at different successional stages. Our findings show that soil microorganisms shape their metabolic potential according to the resources available in the DOM.
+DOM is a mixture of organic compounds that either leach out of decomposing plant material or are released directly by roots, such as sugars and organic acids. Microbes feed on these compounds, transform them, and build new molecules that interact with the rest of the soil. Compounds built by microbes are thought to last longer in soil, because they are structurally more complex and bind tightly to soil minerals. However, very few studies have examined how DOM and microbes interact in tropical ecosystems, and fewer still in the Amazon.
 
-Degraded pasture and early agroforest systems (~10 years) contain a less diverse pool of DOM compounds with lower structural complexity, favoring faster organic matter cycling but potentially contributing less to soil carbon stabilization. In contrast, older agroforestry systems (~30 years) present more complex vegetation structure, resulting in a higher diversity of DOM compounds with greater structural complexity. These conditions promoted slower and potentially more stable organic matter cycling, driven primarily by soil fungal communities.
+We found that soil microbes shape their metabolism to whatever the DOM pool offers them — and that after about three decades, agroforest soils start behaving more like forest soils than like their previous land use, such as degraded pastures. In these systems and young agroforests (around 10 years old), DOM was a narrower mix of simpler compounds. Microbes cycled this material quickly, which means less carbon is likely to be stored long-term. In contrast, older agroforestry systems (around 30 years old) had a more diverse vegetation structure and a wider mix of chemically complex compounds. There, organic matter cycled more slowly, and the chemistry pointed to carbon compounds that are harder to break down, shifting mainly by soil fungi rather than bacteria.
+
+The practical message is that agroforests needs patience and planning. Stabilizing carbon in Amazonian soils takes time: a young agroforest is not yet doing the job a mature one does. But this is a question of system design as much as of age — a well-planned agroforest, with vegetation diverse and layered enough to feed the soil a varied diet of compounds, should begin delivering these benefits sooner. Agroforestry can reconcile farming with soil carbon storage in the Amazon, provided it is given both good design and enough time.
 
 Our results highlight the importance of sustainable agriculture in reconciling agricultural production with the preservation of stable carbon pools in Amazonian soils.
+
+Read the full paper [here](https://doi.org/10.1016/j.jenvman.2026.131266).
 
 ![A conceptual diagram showing the main changes to microbial and dissolved organic matter (DOM) cycling in an agroforestry chronosequence.](FIG6.png)
