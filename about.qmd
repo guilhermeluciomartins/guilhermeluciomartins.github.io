@@ -6,10 +6,6 @@ title: "About me and Skills"
 
 I am an agronomist and soil scientist who works at the intersection of microbial ecology and soil biogeochemistry. I’m always eager to discuss sustainable agriculture over a cup of coffee! ☕
 
-## CV
-
-You can download my CV [here](files/CV_Guilherme_Lucio_Martins_2026.pdf) with the description of my education, working experience, and publications.
-
 # Skills
 
 I study how microbial communities drive carbon and nutrient cycling in soils —

@@ -1,0 +1,21 @@
+---
+title: "Land-use intensification reshapes microbial phosphorus cycling"
+description: "Changes in land use in the Amazon can lead to soil degradation, but agroforests can preserve soil functions similar to those of forests. Soil microbes play a key role in this process by adjusting their phosphorus cycling strategies."
+date: 2026-12-02
+image: FIG1_ISME.png
+categories: [Phosphorus cycle, Agroforestry, Amazon, DOM]
+---
+
+Amazonian soils are naturally poor in nutrients. Thousands of years of intense weathering in a hot, humid climate have left them acidic, with little nutrient supply for plants and rich in iron and aluminium hydroxides. These minerals bind phosphorus (P) tightly, locking it into forms that plants cannot take up. Phosphorus is therefore one of the main constraints on plant growth in the region, making Amazonian forests dependent on biological processes to recycle the P they already have.
+
+Deforestation for agriculture and cattle expansion is one of the region's most pressing problems, and it raises an obvious question: can we farm here more productively without dismantling the systems that keep nutrients in circulation? Agroforestry is a good answer. By combining food production with forest vegetation structure, agroforests present a potential to preserve ecosystem services just like preserved forests. But while this is well known from experience, the mechanisms behind phosphorus cycling in agroforests are still poorly understood.
+
+In this study, we examined the long-term (~30 years) effects of converting primary forest into two contrasting agricultural systems: a low-intensity agroforest, and a citrus monoculture under intensive management. The aim was to understand how soil microorganisms recycle and acquire phosphorus under each system.
+
+We found that land use reshaped the soil's phosphorus fractions, the microbial genes involved in P cycling, and the composition of the dissolved organic matter (DOM) that microbes feed on. Microbes shifted their metabolic strategy depending on how much readily available P was present and how nutrient-rich the DOM was. Genes for acquiring phosphorus from the environment, such as solubilisation, mineralisation, transporters, phosphonate metabolism, were enriched in both the primary forest and the agroforest. The citrus plantation instead carried more genes for building new P-containing molecules internally, such as pyrimidine metabolism and oxidative phosphorylation. When labile P is reduced in soil, microbes needs to metabolic processes to get it. However, when the organic matter pool is depleted, they need to invest in mechanisms involved in recycling what is already inside their cells due to scarcity.
+
+The practical message is that it is possible to combine plant productivity with nutrient cycling even in these nutrient-poor soils. Soil microbes are remarkably adaptable, but they need two things: time to establish, and resources to work with. Stabilising these functions may takes years — yet with good system design, the benefits can arrive sooner. Managing microbial function and organic matter chemistry is a promising route to better phosphorus-use efficiency and more sustainable agriculture in the Amazon, where P is both finite and in short supply.
+
+Read the full story [here](https://doi.org/10.1093/ismeco/ycag027)
+
+![The main effects of long-term changes in land use on the phosphorus cycling processes, organic matter composition, and phosphorus fractions.](FIG1_ISME.png)
