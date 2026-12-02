@@ -8,14 +8,15 @@ website:
     left:
       - href: index.qmd
         text: Home
+      - href: cv.qmd
+        text: Curriculum
       - href: about.qmd
         text: About me and Skills
       - href: publications.qmd
         text: Publications
       - href: notes.qmd
         text: Research Notes
-      - href: cv.qmd
-        text: CV
+
     right:
       - icon: github
         href: https://github.com/guilhermeluciomartins
